@@ -128,7 +128,7 @@ html, body {
 }
 .lower {
   display: grid;
-  grid-template-columns: 1fr 292px;
+  grid-template-columns: 1fr 500px;
   gap: 4px;
   padding: 2px 5px 2px;
   min-height: 0;
@@ -160,8 +160,8 @@ html, body {
 }
 .also ol { margin: 0; padding: 0; list-style: none; }
 .also li {
-  font-size: 11.5px;
-  line-height: 20px;
+  font-size: 10.5px;
+  line-height: 19px;
   white-space: nowrap;
 }
 .also .n { color: #9a3412; font-weight: 700; }

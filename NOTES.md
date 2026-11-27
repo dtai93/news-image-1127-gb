@@ -10,3 +10,6 @@ Weak spots: Middle East is only the Netanyahu story, and Africa is only Lubero p
 
 Done: MIT license, gitignore, main.ts checks a 1024 PNG, stories file, checker.
 Next: phase 2 draws the cream newspaper page from this JSON. Phase 3 polishes type, the 300px read, and the README. A later pass after 18:00 UTC should add the US afternoon, the Europe close, and any new Middle East or Africa wires.
+
+Done: Phase 2 drew the cream broadsheet from data/stories.json. entry.png is 1024x1024, about 78 KB, and main.ts copies it. The page names Friday 27 November 2026, with 3 leads, 10 cards, 23 also-lines, a UTC strip, a numbers rail, and a date-check that leaves out the six 26 Nov items.
+Next: Phase 3 should tighten the 300px read, the Valencia bike, and the Japan pin cluster, then write the README. After 18:00 UTC, swap in the US afternoon, the Europe close, and any stronger Middle East or Africa wire.
