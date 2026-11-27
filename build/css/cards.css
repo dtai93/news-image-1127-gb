@@ -1,0 +1,106 @@
+.lead, .card {
+  background: #fffdf8;
+  border: 1px solid #d4cbb8;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.art {
+  position: relative;
+  flex: none;
+  background: #efe4d0;
+  overflow: hidden;
+}
+.lead .art { height: 132px; }
+.card .art { height: 62px; }
+.art svg { display: block; width: 100%; height: 100%; }
+.cap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 18px 0 4px;
+  background: rgba(27, 39, 68, 0.88);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 16px;
+}
+.badge {
+  position: absolute;
+  top: 1px;
+  right: 2px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #b42318;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 15px;
+  text-align: center;
+}
+.lead h2, .card h2 {
+  margin: 0;
+  font-family: Georgia, Cambria, "Times New Roman", serif;
+  font-weight: 700;
+  color: #1a1208;
+}
+.lead h2 {
+  font-size: 15.5px;
+  line-height: 1.12;
+  padding: 3px 6px 0;
+  max-height: 38px;
+}
+.card h2 {
+  font-size: 14px;
+  line-height: 1.1;
+  padding: 2px 4px 0;
+  max-height: 32px;
+}
+.dek {
+  margin: 0;
+  color: #2a241c;
+}
+.lead .dek {
+  font-size: 12px;
+  line-height: 1.2;
+  padding: 2px 6px 0;
+}
+.card .dek {
+  font-size: 11px;
+  line-height: 1.15;
+  padding: 1px 4px 0;
+  white-space: nowrap;
+}
+.meta {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+.lead .meta { padding: 2px 6px 4px; }
+.card .meta { padding: 1px 4px 3px; }
+.src { font-size: 10.5px; color: #4a433a; white-space: nowrap; }
+.st {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 14px;
+  padding: 0 5px;
+  border-radius: 7px;
+  letter-spacing: 0.03em;
+}
+.st.OFFICIAL { background: #1b2744; }
+.st.REPORTED { background: #8a4b08; }
+.st.CLAIM { background: #5c2d86; }
+.st.RESULT { background: #1c6b38; }
+.st.ONGOING { background: #1a5270; }
