@@ -14,7 +14,7 @@ const LAND = [
   [[95, 6], [106, 0], [118, -4], [128, -8], [138, -4], [128, 2], [114, 2], [100, 4]],
   [[43, -12], [50, -16], [47, -25], [44, -25]]
 ];
-const NUDGE = { 2: [-8, -2], 4: [-4, -10], 5: [-8, 2], 6: [2, 0], 8: [8, 4], 9: [-4, -6], 10: [-8, 4], 11: [8, -4], 12: [-4, 10] };
+const NUDGE = { 2: [-14, -8], 4: [-6, -28], 5: [-20, 16], 6: [28, 0], 8: [18, 10], 9: [16, -18], 10: [-22, 16], 11: [20, -18], 12: [6, 28] };
 function renderMap(host) {
   const W = host.clientWidth || 284;
   const H = host.clientHeight || 210;
@@ -45,8 +45,9 @@ function renderMap(host) {
     const n = NUDGE[s.n];
     if (n) { q[0] += n[0]; q[1] += n[1]; }
     let k = 0;
-    while (placed.some(function (p) { return Math.hypot(p[0] - q[0], p[1] - q[1]) < 13; }) && k < 6) {
-      q[1] += k % 2 ? 8 : -8;
+    while (placed.some(function (p) { return Math.hypot(p[0] - q[0], p[1] - q[1]) < 18; }) && k < 8) {
+      q[0] += k % 2 ? 6 : -6;
+      q[1] += k % 2 ? 10 : -10;
       k++;
     }
     q[0] = Math.max(9, Math.min(W - 9, q[0]));
@@ -56,8 +57,8 @@ function renderMap(host) {
     REGIONS.forEach(function (r) { if (r[0] === s.region) fill = r[1]; });
     const pin = document.createElement("span");
     pin.textContent = String(s.n);
-    pin.style.cssText = "position:absolute;left:" + (q[0] - 8) + "px;top:" + (q[1] - 8) + "px;width:16px;height:16px;border-radius:50%;background:" +
-      fill + ";color:#fff;font-size:10.5px;font-weight:700;line-height:16px;text-align:center;border:1px solid #fff;box-sizing:border-box;";
+    pin.style.cssText = "position:absolute;left:" + (q[0] - 7) + "px;top:" + (q[1] - 7) + "px;width:15px;height:15px;border-radius:50%;background:" +
+      fill + ";color:#fff;font-size:10px;font-weight:700;line-height:15px;text-align:center;border:1px solid #fff;box-sizing:border-box;";
     host.appendChild(pin);
   });
 }

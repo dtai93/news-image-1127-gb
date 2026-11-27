@@ -13,3 +13,6 @@ Next: phase 2 draws the cream newspaper page from this JSON. Phase 3 polishes ty
 
 Done: Phase 2 drew the cream broadsheet from data/stories.json. entry.png is 1024x1024, about 78 KB, and main.ts copies it. The page names Friday 27 November 2026, with 3 leads, 10 cards, 23 also-lines, a UTC strip, a numbers rail, and a date-check that leaves out the six 26 Nov items.
 Next: Phase 3 should tighten the 300px read, the Valencia bike, and the Japan pin cluster, then write the README. After 18:00 UTC, swap in the US afternoon, the Europe close, and any stronger Middle East or Africa wire.
+
+Done: Phase 3 spread the Japan, Spain, and Australia pins, redrew the Valencia bike, and softened two claim lines. entry.png is 1024×1024 and about 79 KB. main.ts matched it twice. README is in place.
+Next: none for this bounty pass. A later wire check could still swap the five small quakes if a stronger Middle East or Africa story appears.

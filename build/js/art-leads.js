@@ -63,6 +63,6 @@ function leadArt(n) {
     '<rect x="214" y="40" width="36" height="4" fill="#d4a017"/>' +
     '<path d="M216 44 L208 58 L226 58 Z" fill="#d4a017"/>' +
     '<path d="M248 46 L240 64 L258 64 Z" fill="#d4a017"/>' +
-    banner("ONE OF THREE WEAK")
+    banner("ONE CASE LOOKS WEAK")
   );
 }

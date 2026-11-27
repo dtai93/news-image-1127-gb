@@ -58,13 +58,17 @@ function cardArt(n) {
   }
   if (n === 10) {
     return cardSvg('<rect width="200" height="70" fill="#e7eef4"/>' +
-      '<circle cx="36" cy="46" r="12" fill="#222"/><circle cx="36" cy="46" r="5" fill="#ccc"/>' +
-      '<circle cx="100" cy="46" r="12" fill="#222"/><circle cx="100" cy="46" r="5" fill="#ccc"/>' +
-      '<path d="M30 42 H96 L108 28 H72 L56 38 Z" fill="#b42318"/>' +
-      '<circle cx="78" cy="24" r="7" fill="#e0b080"/>' +
-      '<rect x="148" y="16" width="6" height="38" fill="#222"/>' +
-      '<rect x="154" y="16" width="12" height="12" fill="#111"/><rect x="166" y="16" width="12" height="12" fill="#f4efe4"/>' +
-      '<rect x="154" y="28" width="12" height="12" fill="#f4efe4"/><rect x="166" y="28" width="12" height="12" fill="#111"/>');
+      '<rect y="56" width="200" height="14" fill="#9aa7b2"/>' +
+      '<rect y="54" width="200" height="3" fill="#f7f3ea"/>' +
+      '<circle cx="46" cy="50" r="14" fill="#222"/><circle cx="46" cy="50" r="6" fill="#ddd"/>' +
+      '<circle cx="108" cy="50" r="14" fill="#222"/><circle cx="108" cy="50" r="6" fill="#ddd"/>' +
+      '<path d="M54 48 L92 48 L102 36 L74 32 L58 42 Z" fill="#b42318"/>' +
+      '<path d="M74 32 L66 20 L86 18 L98 32 Z" fill="#1b2744"/>' +
+      '<circle cx="82" cy="18" r="8" fill="#c0392b"/>' +
+      '<rect x="146" y="8" width="4" height="46" fill="#222"/>' +
+      '<rect x="150" y="8" width="11" height="11" fill="#111"/><rect x="161" y="8" width="11" height="11" fill="#f4efe4"/>' +
+      '<rect x="150" y="19" width="11" height="11" fill="#f4efe4"/><rect x="161" y="19" width="11" height="11" fill="#111"/>' +
+      '<text x="172" y="48" text-anchor="middle" fill="#1b2744" font-family="Segoe UI,Arial" font-size="12" font-weight="700">LAST</text>');
   }
   if (n === 11) {
     return cardSvg('<rect width="200" height="70" fill="#f4efe4"/>' +
