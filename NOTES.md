@@ -16,3 +16,6 @@ Next: Phase 3 should tighten the 300px read, the Valencia bike, and the Japan pi
 
 Done: Phase 3 spread the Japan, Spain, and Australia pins, redrew the Valencia bike, and softened two claim lines. entry.png is 1024×1024 and about 79 KB. main.ts matched it twice. README is in place.
 Next: none for this bounty pass. A later wire check could still swap the five small quakes if a stronger Middle East or Africa story appears.
+
+Done: Full UTC day refresh at 2026-11-28 00:40 UTC. Replaced five small quakes plus the Walkman, Kobe tax, and Adelaide poll lines with Ireland 38-14, Quebec's Bill 21 ruling, Norse's bankruptcy filing, the DWP outage, Mexico's DEA complaint, the El Hierro deaths, the Gaza strike, and Mackenzie's manslaughter verdict. Lyon is now an official drop. The Thursday Hormuz ship strike stays in the date check. No single Black Friday or Dow close was solid enough to print.
+Next: none. entry.png is 1024x1024, about 80 KB, and main.ts matched it twice.
