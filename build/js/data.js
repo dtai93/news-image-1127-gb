@@ -1,10 +1,10 @@
 const REGIONS = [
-  ["Europe", "#1e4d8c", 5],
-  ["Middle East", "#9a6b12", 1],
-  ["Africa", "#2a6b32", 2],
-  ["Asia", "#b4332a", 17],
-  ["Americas", "#5c3d8a", 3],
-  ["Oceania", "#0d7a6f", 8]
+  ["Europe", "#1e4d8c", 9],
+  ["Middle East", "#9a6b12", 2],
+  ["Africa", "#2a6b32", 3],
+  ["Asia", "#b4332a", 13],
+  ["Americas", "#5c3d8a", 4],
+  ["Oceania", "#0d7a6f", 5]
 ];
 const FIGURES = [
   ["65–65", "NZ seats apiece, final count"],
@@ -15,12 +15,12 @@ const FIGURES = [
   ["108", "Australia all out at the Gabba"]
 ];
 const TIMELINE = [
-  ["00:07", "Solomons quake"],
   ["01:00", "NZ final count"],
-  ["02:13", "Vanuatu quake"],
-  ["04:44", "Chile quake"],
   ["06:00", "Nikkei up 2%"],
-  ["06:30", "KOSPI higher"]
+  ["06:30", "KOSPI higher"],
+  ["13:27", "Norse files"],
+  ["22:17", "Ireland 38-14"],
+  ["22:58", "Lyon dropped"]
 ];
 const LEFT_OUT = [
   "Macy's parade postponed to Saturday, 26 Nov",
@@ -28,7 +28,8 @@ const LEFT_OUT = [
   "Two Italians killed in a Kuwait drone strike, 26 Nov",
   "EU budget summit ended with no deal, 26 Nov",
   "De Cos named next ECB president, 26 Nov",
-  "Kim Jong Un toured nuclear sites, 26 Nov"
+  "Kim Jong Un toured nuclear sites, 26 Nov",
+  "US said it fired on a ship Thursday, 26 Nov"
 ];
 const KEYS = ["n", "tier", "status", "region", "field", "place", "lat", "lon", "headline", "dek", "source"];
 const RAW = [
@@ -50,24 +51,24 @@ const RAW = [
   [16, "also", "CLAIM", "Asia", "politics", "Dhaka", 23.81, 90.41, "Hasina claims a 16 Dec return", "Says she will leave Delhi that day.", "BBC"],
   [17, "also", "OFFICIAL", "Americas", "politics", "Caracas", 10.48, -66.9, "Moves to lift an office ban", "Speaker wants the law repealed.", "BBC"],
   [18, "also", "OFFICIAL", "Europe", "sport", "Cardiff", 51.48, -3.18, "Fury cleared to box Joshua", "Cleared for 11 December in Cardiff.", "BBC Sport"],
-  [19, "also", "CLAIM", "Oceania", "sport", "Perth", -31.95, 115.86, "Lyon may miss the Test", "Reports say the spinner could sit out.", "BBC Sport"],
+  [19, "also", "OFFICIAL", "Oceania", "sport", "Melbourne", -37.81, 144.96, "Lyon dropped for the Tests", "Left out of the series from 9 December.", "BBC Sport"],
   [20, "also", "RESULT", "Asia", "markets", "Seoul", 37.57, 126.98, "KOSPI closes 204 points up", "Up 204.47 points to 4,915.68.", "Kabutan"],
   [21, "also", "OFFICIAL", "Asia", "education", "Kasumigaseki", 35.67, 139.75, "Truancy hit 359,424", "359,424 pupils absent 30 days or more.", "Japan Times"],
   [22, "also", "OFFICIAL", "Asia", "economy", "Otemachi", 35.69, 139.77, "Queries a 15% US tariff", "Akazawa said a 15% duty could hurt.", "Japan Times"],
   [23, "also", "REPORTED", "Europe", "health", "London", 51.51, -0.13, "45% faced racism at work", "Of 2,506 adults, 45% reported racism.", "Guardian"],
   [24, "also", "ONGOING", "Asia", "politics", "Taipei", 25.03, 121.57, "Local elections on Saturday", "Mayors in 22 districts; vote is Saturday.", "Guardian"],
-  [25, "also", "OFFICIAL", "Oceania", "science", "Auki", -9.58, 161.24, "M5.1 quake, no tsunami", "Magnitude 5.1 at 00:07 UTC, no tsunami.", "USGS"],
-  [26, "also", "OFFICIAL", "Americas", "science", "Puerto Aysen", -44.57, -79.76, "M5.0 quake, no tsunami", "Magnitude 5.0 at 04:44 UTC, no tsunami.", "USGS"],
-  [27, "also", "OFFICIAL", "Asia", "culture", "Minato", 35.66, 139.75, "Walkman up to 655,000 yen", "New line costs up to 655,000 yen.", "Japan Times"],
-  [28, "also", "OFFICIAL", "Asia", "economy", "Kobe", 34.69, 135.2, "Vacant-condo tax of 0.7%", "Draft levy is 0.7% of assessed value.", "Japan Times"],
+  [25, "also", "RESULT", "Europe", "sport", "Twickenham", 51.46, -0.34, "Ireland beat Australia 38-14", "Five tries; fifth in the championship.", "BBC Sport"],
+  [26, "also", "RESULT", "Americas", "law", "Ottawa", 45.42, -75.7, "Court upholds Quebec symbol ban", "Bill 21 stands; officials may cover faces.", "BBC"],
+  [27, "also", "OFFICIAL", "Europe", "economy", "Arendal", 58.46, 8.77, "Norse files for bankruptcy", "Carrier could not raise short-term funds.", "CNBC"],
+  [28, "also", "REPORTED", "Europe", "tech", "Westminster", 51.5, -0.12, "Benefits websites taken offline", "DWP cited a cyber incident; no known data loss.", "BBC"],
   [29, "also", "ONGOING", "Americas", "disaster", "New York", 40.71, -74.01, "Hundreds of flights delayed", "Delays continued through Friday.", "BBC"],
-  [30, "also", "OFFICIAL", "Oceania", "science", "Sola", -14.63, 167.86, "M5.0 quake, no tsunami", "Magnitude 5.0 at 02:13 UTC, no tsunami.", "USGS"],
+  [30, "also", "OFFICIAL", "Americas", "politics", "Mexico City", 19.43, -99.13, "Mexico objects to DEA tip line", "Minister complained to the US ambassador.", "Al Jazeera"],
   [31, "also", "REPORTED", "Asia", "markets", "Marunouchi", 35.68, 139.76, "Dollar in the lower 159s", "Dollar hovered in the lower 159-yen range.", "Kabutan"],
   [32, "also", "OFFICIAL", "Asia", "markets", "Nihonbashi", 35.68, 139.77, "Net sale of 918.8bn yen", "Foreigners sold that sum this week.", "Kabutan"],
-  [33, "also", "OFFICIAL", "Asia", "science", "Tobelo", 2.04, 126.65, "M4.6 quake, no tsunami", "Magnitude 4.6 at 04:17 UTC, no tsunami.", "USGS"],
-  [34, "also", "REPORTED", "Oceania", "media", "Adelaide", -34.93, 138.6, "Posts banned Spain polls", "Carries polls during Spain's blackout.", "Guardian"],
+  [33, "also", "REPORTED", "Europe", "disaster", "El Hierro", 27.74, -17.99, "8 to 10 dead on a boat", "Bodies on a boat of about 100 people.", "Al Jazeera"],
+  [34, "also", "REPORTED", "Middle East", "war", "Gaza", 31.5, 34.47, "Four killed; Hamas says son lived", "Four died; the leader's son survived.", "Al Jazeera"],
   [35, "also", "OFFICIAL", "Asia", "crime", "Chiyoda", 35.69, 139.75, "Warns of drink spiking", "Spiking up by more than half; 93% men.", "Japan Times"],
-  [36, "also", "OFFICIAL", "Asia", "science", "Vilyuchinsk", 51.39, 159.37, "M4.8 quake, no tsunami", "Magnitude 4.8 at 11:02 UTC, no tsunami.", "USGS"]
+  [36, "also", "RESULT", "Africa", "law", "Mombasa", -4.05, 39.67, "Guilty over 123 deaths", "Mackenzie and 29 followers convicted.", "Al Jazeera"]
 ];
 const STORIES = RAW.map(function (r) {
   const o = {};

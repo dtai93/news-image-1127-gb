@@ -101,7 +101,7 @@ function render() {
   dc.appendChild(p1);
   dc.appendChild(el("p", null, "Left out: " + LEFT_OUT.join(" · ")));
   page.appendChild(dc);
-  page.appendChild(el("footer", "foot", "Sources: RNZ · BBC · Guardian · Japan Times · Kabutan · Nikkei Asia · Jiji · Reuters · USGS. Scenes are drawn illustrations, not photographs."));
+  page.appendChild(el("footer", "foot", "Sources: RNZ · BBC · Guardian · Japan Times · Kabutan · Reuters · Al Jazeera · CNBC. Scenes are drawn illustrations, not photographs."));
   renderMap(document.getElementById("map"));
 }
 render();
